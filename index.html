@@ -88,9 +88,13 @@
 <body>
   <div class="container">
     <h1>개인정보처리방침</h1>
-    <p class="updated">시행일: 2026년 3월 26일 | 최종 수정: 2026년 5월 1일</p>
+    <p class="updated">시행일: 2026년 3월 26일 | 최종 수정: 2026년 12월 14일 (앱 버전 1.3.0 반영)</p>
 
     <p>본 개인정보처리방침은 <strong>감사 일기</strong>(이하 "앱")의 개인정보 수집, 이용, 제공 및 보호에 관한 사항을 안내합니다. 개발자(이하 "운영자")는 이용자의 개인정보를 소중히 여기며, 「개인정보 보호법」 등 관련 법령을 준수합니다.</p>
+
+    <div class="highlight">
+      <p><strong>앱 버전 1.3.0부터 회원가입·로그인이 없습니다.</strong> 감사 일기 내용, 이용 기록(XP·레벨·뱃지), 닉네임, 알림 설정은 <strong>이용자의 기기에만 저장</strong>되며 운영자의 서버로 전송되지 않습니다. 운영자는 이 정보를 수집하거나 열람할 수 없습니다.</p>
+    </div>
 
     <h2>1. 수집하는 개인정보 항목</h2>
 
@@ -104,75 +108,34 @@
       </thead>
       <tbody>
         <tr>
-          <td>이메일 주소, 비밀번호(암호화)</td>
-          <td>회원가입 및 로그인</td>
-          <td>회원 탈퇴 시까지</td>
+          <td>기기 식별자(광고 ID 등), IP 주소(대략적인 위치 추정에 쓰일 수 있음), 광고 노출·클릭 등 상호작용 정보, 앱·광고 SDK의 진단 정보(비정상 종료 기록 등)</td>
+          <td>비맞춤형 광고 제공, 광고 성과 측정, 부정 사용 방지 — 광고 SDK(Google AdMob)가 자동으로 수집</td>
+          <td>Google의 개인정보 처리 정책에 따름</td>
         </tr>
         <tr>
-          <td>Google 계정 정보(이름, 이메일)</td>
-          <td>소셜 로그인</td>
-          <td>회원 탈퇴 시까지</td>
-        </tr>
-        <tr>
-          <td>감사 일기 내용</td>
-          <td>서비스 핵심 기능 제공, 감정·키워드 자동 분석, 프리미엄 AI 인사이트·추천(동의 시)</td>
-          <td>회원 탈퇴 시까지</td>
-        </tr>
-        <tr>
-          <td>앱 이용 기록(스트릭, XP, 레벨)</td>
-          <td>사용자 통계 및 동기부여 기능</td>
-          <td>회원 탈퇴 시까지</td>
-        </tr>
-        <tr>
-          <td>구매 정보(거래 ID, 상품 ID)</td>
-          <td>인앱 결제 및 구독 관리</td>
-          <td>관련 법령에 따른 보존 기간</td>
-        </tr>
-        <tr>
-          <td>기기 식별자, IP 주소</td>
-          <td>광고 제공(비맞춤형)</td>
-          <td>수집 후 즉시 익명 처리</td>
-        </tr>
-        <tr>
-          <td>앱 사용 이벤트(화면 조회, 세션 등)</td>
-          <td>앱 품질 개선 및 통계 (Firebase Analytics)</td>
-          <td>최대 14개월 (Firebase Analytics 기본 보존 기간)</td>
-        </tr>
-        <tr>
-          <td>푸시 알림 토큰</td>
-          <td>리마인더 알림 발송</td>
-          <td>앱 삭제 또는 알림 해제 시까지</td>
-        </tr>
-        <tr>
-          <td>시간대 정보(IANA timezone, 예: Asia/Seoul)</td>
-          <td>이용자 현지 일자/월 기준의 정확한 AI 추천·통계 매칭</td>
-          <td>회원 탈퇴 시까지</td>
+          <td>(예전 계정 가져오기를 이용하는 경우) 이메일 주소·비밀번호, 또는 Google·Apple 계정 인증 정보</td>
+          <td>이전 버전(1.2.x 이하)에서 클라우드에 저장한 일기·통계·이름을 기기로 가져오기 위한 본인 확인</td>
+          <td>가져오기가 끝나면 즉시 로그아웃하며, 앱에 인증 정보를 저장하지 않음</td>
         </tr>
       </tbody>
     </table>
 
+    <p>기기에만 저장되는 정보(감사 일기 내용, 이용 기록, 닉네임, 알림 설정)는 운영자가 수집하지 않습니다. 이용자가 직접 만든 백업 파일 역시 이용자가 보관·관리합니다.</p>
+
     <h2>2. 개인정보의 수집 방법</h2>
     <ul>
-      <li>회원가입 및 소셜 로그인 시 이용자가 직접 입력</li>
-      <li>앱 사용 과정에서 자동으로 생성 (일기 내용, 이용 기록 등)</li>
-      <li>Google Play Store / Apple App Store를 통한 결제 시 자동 수집</li>
+      <li>앱 사용 중 광고 SDK(Google AdMob)를 통한 자동 수집</li>
+      <li>예전 계정 가져오기 시 이용자가 직접 입력하거나 Google·Apple 로그인으로 인증</li>
     </ul>
 
     <h2>3. 개인정보의 이용 목적</h2>
     <ul>
-      <li><strong>서비스 제공:</strong> 감사 일기 작성, 저장, 조회 기능</li>
-      <li><strong>회원 관리:</strong> 회원 식별, 로그인 인증</li>
-      <li><strong>통계 기능:</strong> 스트릭, XP, 레벨 등 사용자 동기부여 기능</li>
-      <li><strong>결제 관리:</strong> 프리미엄 구독 및 광고 제거 구매 처리</li>
-      <li><strong>알림 서비스:</strong> 감사 리마인더 및 아침 알림 발송</li>
-      <li><strong>광고 제공:</strong> 비맞춤형(Non-personalized) 광고 표시</li>
-      <li><strong>감정·키워드 분석:</strong> 일기 텍스트의 감정 점수·주요 명사 자동 분석을 통한 통계·차트 제공 (전 사용자 대상)</li>
-      <li><strong>AI 인사이트 (프리미엄 전용):</strong> 일기 텍스트 분석을 통한 월간 AI 인사이트 및 일일 감사 추천 생성 (별도 동의 시)</li>
-      <li><strong>품질 개선 통계:</strong> 앱 사용 이벤트 수집을 통한 서비스 개선</li>
+      <li><strong>광고 제공:</strong> 앱 운영을 위한 비맞춤형(Non-personalized) 배너 광고 표시 및 성과 측정</li>
+      <li><strong>예전 계정 가져오기:</strong> 이전 버전 이용자의 클라우드 기록을 기기로 옮기기 위한 본인 확인</li>
     </ul>
 
-    <h2>4. 개인정보의 제3자 제공</h2>
-    <p>운영자는 원칙적으로 이용자의 개인정보를 외부에 제공하지 않습니다. 다만, 다음의 경우에는 예외로 합니다. 모든 제공처는 데이터를 학습 목적으로 사용하지 않으며, 저장 및 처리만을 목적으로 합니다.</p>
+    <h2>4. 개인정보의 제3자 제공 및 처리 위탁</h2>
+    <p>운영자는 원칙적으로 이용자의 개인정보를 외부에 제공하지 않습니다. 다만, 앱 기능 제공을 위해 다음과 같이 처리됩니다.</p>
 
     <table>
       <thead>
@@ -180,118 +143,70 @@
           <th>제공받는 자</th>
           <th>제공 항목</th>
           <th>제공 목적</th>
-          <th>동의 구분</th>
         </tr>
       </thead>
       <tbody>
         <tr>
-          <td>Google (Firebase Authentication / Firestore)</td>
-          <td>인증 정보, 일기 데이터, 프로필</td>
-          <td>클라우드 데이터 저장 및 인증 서비스</td>
-          <td>회원가입 시 동의</td>
-        </tr>
-        <tr>
-          <td>Google (Cloud Natural Language API)</td>
-          <td>감사 일기 텍스트</td>
-          <td>감정 점수·주요 명사 자동 분석 (전 사용자 대상, 학습 미사용)</td>
-          <td>서비스 이용 시 동의</td>
-        </tr>
-        <tr>
-          <td>Google (Gemini API)<br><small>※ Firebase Cloud Functions 경유</small></td>
-          <td>감사 일기 텍스트, 이용자 이름</td>
-          <td>프리미엄 AI 인사이트·감사 추천 생성 (학습 미사용). 일기 텍스트는 Firebase Cloud Functions(자체 서버 코드)를 거쳐 Gemini API로 전달되며, 저장되지 않고 응답 생성 후 즉시 폐기됩니다.</td>
-          <td><strong>별도 동의 (철회 가능)</strong></td>
-        </tr>
-        <tr>
-          <td>Google (Firebase Analytics)</td>
-          <td>앱 사용 이벤트, 기기 정보, 광고 식별자</td>
-          <td>앱 품질 개선 및 통계 분석</td>
-          <td>서비스 이용 시 동의</td>
-        </tr>
-        <tr>
           <td>Google (AdMob)</td>
-          <td>기기 식별자, IP 주소</td>
-          <td>비맞춤형 광고 제공</td>
-          <td>서비스 이용 시 동의</td>
+          <td>기기 식별자, IP 주소, 광고 상호작용·진단 정보</td>
+          <td>비맞춤형 광고 제공 및 측정</td>
         </tr>
         <tr>
-          <td>Google Play Store / Apple App Store</td>
-          <td>결제 정보</td>
-          <td>인앱 결제 처리</td>
-          <td>결제 시 동의</td>
+          <td>Google (Firebase Authentication / Firestore)</td>
+          <td>이전 버전 계정 정보, 클라우드에 저장된 기존 일기·통계</td>
+          <td>예전 계정 가져오기 (2027년 6월까지 제공)</td>
+        </tr>
+        <tr>
+          <td>Apple (Sign in with Apple)</td>
+          <td>Apple 계정 인증 정보</td>
+          <td>예전 계정 가져오기 시 본인 확인 (iOS)</td>
         </tr>
       </tbody>
     </table>
 
+    <p>앱 버전 1.3.0부터 AI 분석(Google Gemini API), 감정 분석 서버(Google Cloud Natural Language API), 사용 통계(Firebase Analytics), 인앱 결제는 사용하지 않습니다. 감정·키워드 분석은 기기 안에서 처리됩니다.</p>
+
     <h2>5. 개인정보의 보유 및 파기</h2>
     <ul>
-      <li>이용자가 회원 탈퇴를 요청하면 지체 없이 해당 개인정보를 파기합니다.</li>
-      <li>일기 내용, 이용 기록, 프로필 정보는 탈퇴 후 <strong>30일 이내</strong>에 복구 불가능한 방법으로 삭제됩니다.</li>
-      <li>결제 관련 기록은 「전자상거래 등에서의 소비자보호에 관한 법률」에 따라 <strong>5년간</strong> 보존됩니다.</li>
-      <li>기기에 저장된 로컬 데이터(알림 설정 등)는 앱 삭제 시 자동으로 제거됩니다.</li>
+      <li><strong>기기에 저장된 정보:</strong> 앱을 삭제하거나 [설정 &gt; 초기화 &gt; 데이터 완전 삭제]를 실행하면 즉시 삭제됩니다. 단, 운영체제의 기기 백업(iCloud 백업, Android 자동 백업)에 포함될 수 있으며 이는 이용자의 백업 설정에 따릅니다.</li>
+      <li><strong>이전 버전의 클라우드 데이터:</strong> 이전 버전(1.2.x 이하)에서 클라우드에 저장된 계정 정보·일기·통계는 예전 계정 가져오기 제공을 위해 보관하다가 <strong>2027년 6월 이후 일괄 파기</strong>합니다. 그 전에 삭제를 원하시면 아래 연락처 또는 <a href="./delete-account.html">데이터 삭제 요청 페이지</a>로 요청해 주세요.</li>
+      <li><strong>이전 구독 결제 기록:</strong> 「전자상거래 등에서의 소비자보호에 관한 법률」에 따라 <strong>5년간</strong> 보존됩니다.</li>
     </ul>
 
-    <h2>6. AI 기능 이용 동의 (프리미엄 전용)</h2>
+    <h2>6. 광고 및 추적</h2>
     <div class="highlight">
-      <p>프리미엄 구독자가 <strong>AI 인사이트 및 감사 추천</strong> 기능을 이용하기 위해서는 일기 텍스트가 Google LLC (Gemini API)로 전달되는 것에 대한 별도 동의가 필요합니다.</p>
+      <p>본 앱은 <strong>비맞춤형 광고(Non-personalized Ads)</strong>만 요청합니다. 이용자의 관심사나 다른 앱·웹사이트에서의 활동을 기반으로 한 맞춤형 광고와 추적을 하지 않으며, iOS에서 앱 추적 투명성(ATT) 권한을 요청하지 않습니다.</p>
     </div>
     <ul>
-      <li><strong>동의 시점:</strong> 프리미엄 구독 결제 시 또는 AI 기능 최초 사용 시</li>
-      <li><strong>전달 데이터:</strong> 감사 일기 텍스트, 이용자 이름 (일기 작성자 개인화 목적)</li>
-      <li><strong>이용 목적:</strong> 월간 AI 인사이트 및 일일 감사 추천 생성</li>
-      <li><strong>처리 방식:</strong> Gemini API는 전달된 데이터를 모델 학습에 사용하지 않습니다 (Google 공식 정책).</li>
-      <li><strong>보유 기간:</strong> Gemini API 호출 시 일시 전달되며, 생성된 응답은 Firestore의 이용자 문서(<code>users/{uid}/recommendations</code>, <code>users/{uid}/insights</code>)에 저장됩니다. 회원 탈퇴 시 함께 삭제됩니다.</li>
-      <li><strong>동의 철회:</strong> 앱 내 <strong>[설정 &gt; AI 기능 동의 철회]</strong>에서 언제든 철회할 수 있습니다.</li>
+      <li>광고는 콘텐츠 등급 PG(보호자 지도) 이하로 제한됩니다.</li>
+      <li>Android 이용자는 [설정 &gt; Google &gt; 광고]에서 광고 ID를 재설정하거나 삭제할 수 있습니다.</li>
+      <li>별도의 분석·추적 SDK(Firebase Analytics, Amplitude, Mixpanel 등)는 사용하지 않습니다.</li>
     </ul>
-    <p>AI 기능 동의는 <strong>Gemini API를 통한 프리미엄 AI 인사이트·추천에만</strong> 적용됩니다. 동의를 거부하거나 철회해도 다음 기능은 계속 이용할 수 있습니다.</p>
+
+    <h2>7. 이용자의 권리</h2>
     <ul>
-      <li>감사 일기 작성·저장·조회 기능</li>
-      <li>감정 점수·주요 명사 자동 분석 및 차트 (Google Cloud Natural Language 기반)</li>
-      <li>프리미엄 구독 및 광고 제거 혜택</li>
-      <li>스트릭·XP·레벨·통계 기능</li>
+      <li><strong>기기 데이터:</strong> 앱의 [설정 &gt; 내 데이터]에서 백업 파일을 내보내거나, [데이터 완전 삭제]로 언제든 직접 삭제할 수 있습니다.</li>
+      <li><strong>이전 버전 클라우드 데이터:</strong> 열람·정정·삭제·처리정지를 아래 연락처로 요청할 수 있으며, 지체 없이 처리합니다.</li>
     </ul>
 
-    <h2>7. 광고 및 추적</h2>
-    <div class="highlight">
-      <p>본 앱은 <strong>비맞춤형 광고(Non-personalized Ads)</strong>만을 표시합니다. 이용자의 관심사나 행동 데이터를 기반으로 한 맞춤형 광고 추적을 하지 않습니다.</p>
-    </div>
+    <h2>8. 개인정보의 안전성 확보 조치</h2>
     <ul>
-      <li>프리미엄 구독 또는 광고 제거 상품을 구매한 이용자에게는 광고가 표시되지 않습니다.</li>
-      <li>별도의 제3자 분석/추적 SDK(Amplitude, Mixpanel 등)는 사용하지 않습니다.</li>
-      <li>Google Firebase Analytics는 앱 품질 개선 통계 목적으로만 사용되며, 맞춤형 광고 추적에는 사용되지 않습니다.</li>
+      <li>일기와 이용 기록은 기기 안에만 저장되며 운영자 서버로 전송되지 않습니다.</li>
+      <li>예전 계정 가져오기와 광고 통신은 SSL/TLS 암호화 통신을 사용합니다.</li>
+      <li>가져오기는 읽기 전용으로 동작하며, 끝나면 즉시 로그아웃합니다.</li>
     </ul>
 
-    <h2>8. 이용자의 권리</h2>
-    <p>이용자는 다음과 같은 권리를 행사할 수 있습니다.</p>
-    <ul>
-      <li><strong>열람권:</strong> 본인의 개인정보 처리 현황을 확인할 수 있습니다.</li>
-      <li><strong>정정·삭제권:</strong> 부정확한 정보의 정정 또는 삭제를 요청할 수 있습니다.</li>
-      <li><strong>처리 정지권:</strong> 개인정보 처리의 정지를 요청할 수 있습니다.</li>
-      <li><strong>AI 기능 동의 철회:</strong> 설정 &gt; AI 기능 동의 철회에서 즉시 철회 가능합니다.</li>
-      <li><strong>회원 탈퇴:</strong> 앱 내 설정에서 언제든 회원 탈퇴가 가능합니다.</li>
-    </ul>
-    <p>위 권리 행사는 아래 연락처를 통해 요청하실 수 있으며, 지체 없이 처리하겠습니다.</p>
+    <h2>9. 아동의 개인정보 보호</h2>
+    <p>본 앱은 만 14세 미만 아동을 대상으로 하지 않으며, 만 14세 미만 아동의 개인정보를 알면서 수집하지 않습니다.</p>
 
-    <h2>9. 개인정보의 안전성 확보 조치</h2>
-    <ul>
-      <li>비밀번호는 암호화하여 저장하며, 운영자도 확인할 수 없습니다.</li>
-      <li>모든 데이터 전송은 SSL/TLS 암호화 통신을 사용합니다.</li>
-      <li>Firebase의 보안 규칙을 통해 인가된 사용자만 본인의 데이터에 접근할 수 있습니다.</li>
-      <li>일기 데이터는 Google Cloud(Firebase Firestore)에 안전하게 저장됩니다.</li>
-    </ul>
-
-    <h2>10. 아동의 개인정보 보호</h2>
-    <p>본 앱은 만 14세 미만 아동의 개인정보를 수집하지 않습니다. 만 14세 미만임을 인지한 경우 해당 정보를 즉시 삭제합니다. 프리미엄 구독 및 AI 기능 이용은 만 14세 이상만 가능합니다.</p>
-
-    <h2>11. 개인정보처리방침의 변경</h2>
+    <h2>10. 개인정보처리방침의 변경</h2>
     <p>본 방침이 변경되는 경우 시행일 최소 7일 전 앱 내 공지 또는 이메일을 통해 사전 안내합니다. 변경된 방침은 본 페이지에 게시됩니다.</p>
 
-    <h2>12. 연락처</h2>
+    <h2>11. 연락처</h2>
     <div class="highlight">
       <p><strong>앱 이름:</strong> 감사 일기</p>
       <p><strong>개발자:</strong> 감사일기 개발팀 (Logblock)</p>
       <p><strong>이메일:</strong> <a href="mailto:logblockai@gmail.com">logblockai@gmail.com</a></p>
-      <p><strong>GitHub:</strong> <a href="https://github.com/Logblock/gratitudediary.app">https://github.com/Logblock/gratitudediary.app</a></p>
     </div>
     <p>개인정보 관련 문의, 열람·정정·삭제·처리정지 요청은 위 이메일로 연락해 주시면 신속하게 처리하겠습니다.</p>
 

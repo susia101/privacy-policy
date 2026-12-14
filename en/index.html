@@ -88,210 +88,125 @@
 <body>
   <div class="container">
     <h1>Privacy Policy</h1>
-    <p class="updated">Effective Date: March 26, 2026 | Last Updated: May 1, 2026</p>
+    <p class="updated">Effective Date: March 26, 2026 | Last Updated: December 14, 2026 (app version 1.3.0)</p>
 
     <p>This Privacy Policy describes how <strong>Gratitude Diary</strong> (the "App") collects, uses, shares, and protects your personal information. The developer (the "Operator") values your privacy and complies with applicable data protection laws.</p>
+
+    <div class="highlight">
+      <p><strong>Starting with app version 1.3.0, there is no account or sign-in.</strong> Your journal entries, activity records (XP, levels, badges), nickname, and notification settings are <strong>stored only on your device</strong> and are never sent to the Operator's servers. The Operator cannot collect or view this information.</p>
+    </div>
 
     <h2>1. Information We Collect</h2>
 
     <table>
       <thead>
         <tr>
-          <th>Data Category</th>
+          <th>Information</th>
           <th>Purpose</th>
-          <th>Retention Period</th>
+          <th>Retention</th>
         </tr>
       </thead>
       <tbody>
         <tr>
-          <td>Email address, password (encrypted)</td>
-          <td>Account registration and login</td>
-          <td>Until account deletion</td>
+          <td>Device identifiers (such as the advertising ID), IP address (which may be used to estimate approximate location), ad interaction data such as views and taps, and diagnostic data from the app and ad SDK (such as crash logs)</td>
+          <td>Serving non-personalized ads, measuring ad performance, and preventing fraud — collected automatically by the ad SDK (Google AdMob)</td>
+          <td>Per Google's privacy policies</td>
         </tr>
         <tr>
-          <td>Google account info (name, email)</td>
-          <td>Social login</td>
-          <td>Until account deletion</td>
-        </tr>
-        <tr>
-          <td>Gratitude diary entries</td>
-          <td>Core service functionality, automated sentiment/keyword analysis, premium AI insights and recommendations (with consent)</td>
-          <td>Until account deletion</td>
-        </tr>
-        <tr>
-          <td>App usage data (streaks, XP, level)</td>
-          <td>User statistics and motivation features</td>
-          <td>Until account deletion</td>
-        </tr>
-        <tr>
-          <td>Purchase info (transaction ID, product ID)</td>
-          <td>In-app purchases and subscription management</td>
-          <td>As required by applicable law</td>
-        </tr>
-        <tr>
-          <td>Device identifier, IP address</td>
-          <td>Ad delivery (non-personalized)</td>
-          <td>Anonymized immediately after collection</td>
-        </tr>
-        <tr>
-          <td>App usage events (screen views, sessions, etc.)</td>
-          <td>App quality improvement and analytics (Firebase Analytics)</td>
-          <td>Up to 14 months (Firebase Analytics default retention)</td>
-        </tr>
-        <tr>
-          <td>Push notification token</td>
-          <td>Sending reminder notifications</td>
-          <td>Until app uninstall or notifications disabled</td>
-        </tr>
-        <tr>
-          <td>Time zone (IANA, e.g., Asia/Seoul)</td>
-          <td>Accurate matching of daily/monthly AI recommendations and statistics in the user's local time zone</td>
-          <td>Until account deletion</td>
+          <td>(Only if you use "Import from old account") email and password, or Google / Apple sign-in credentials</td>
+          <td>Verifying your identity to bring journal entries, stats, and your name saved in the cloud by earlier versions (1.2.x and below) onto your device</td>
+          <td>You are signed out as soon as the import finishes; credentials are not stored in the app</td>
         </tr>
       </tbody>
     </table>
 
+    <p>Information stored only on your device (journal entries, activity records, nickname, notification settings) is not collected by the Operator. Backup files you export are kept and managed by you.</p>
+
     <h2>2. How We Collect Information</h2>
     <ul>
-      <li>Directly provided by you during registration or social login</li>
-      <li>Automatically generated through your use of the App (diary entries, usage data, etc.)</li>
-      <li>Automatically collected through payments via Google Play Store or Apple App Store</li>
+      <li>Automatically through the ad SDK (Google AdMob) while you use the App</li>
+      <li>Entered by you, or authenticated via Google / Apple sign-in, when you import from an old account</li>
     </ul>
 
-    <h2>3. How We Use Your Information</h2>
+    <h2>3. How We Use Information</h2>
     <ul>
-      <li><strong>Service delivery:</strong> Writing, saving, and viewing gratitude diary entries</li>
-      <li><strong>Account management:</strong> User identification and login authentication</li>
-      <li><strong>Statistics features:</strong> Streaks, XP, levels, and other motivation tools</li>
-      <li><strong>Payment management:</strong> Processing premium subscriptions and ad-removal purchases</li>
-      <li><strong>Notifications:</strong> Sending gratitude reminders and morning alerts</li>
-      <li><strong>Advertising:</strong> Displaying non-personalized ads</li>
-      <li><strong>Sentiment and keyword analysis:</strong> Automated analysis of sentiment scores and key nouns in diary text for statistics and charts (applies to all users)</li>
-      <li><strong>AI insights (Premium only):</strong> Generating monthly AI insights and daily gratitude recommendations from diary text (with separate consent)</li>
-      <li><strong>Quality analytics:</strong> Collecting app usage events to improve the service</li>
+      <li><strong>Advertising:</strong> Showing non-personalized banner ads that help keep the App running, and measuring their performance</li>
+      <li><strong>Importing from an old account:</strong> Verifying your identity to move your cloud records from earlier versions onto your device</li>
     </ul>
 
-    <h2>4. Sharing Your Information</h2>
-    <p>We do not sell or share your personal information with third parties except as described below. None of the recipients use your data for model training; processing is limited to storage and the stated purpose.</p>
+    <h2>4. Sharing and Processing by Third Parties</h2>
+    <p>The Operator does not share your personal information with third parties, except as needed to provide the following features.</p>
 
     <table>
       <thead>
         <tr>
           <th>Recipient</th>
-          <th>Data Shared</th>
+          <th>Information</th>
           <th>Purpose</th>
-          <th>Consent Type</th>
         </tr>
       </thead>
       <tbody>
         <tr>
-          <td>Google (Firebase Authentication / Firestore)</td>
-          <td>Authentication data, diary entries, profile</td>
-          <td>Cloud data storage and authentication services</td>
-          <td>Agreed at sign-up</td>
-        </tr>
-        <tr>
-          <td>Google (Cloud Natural Language API)</td>
-          <td>Gratitude diary text</td>
-          <td>Automated sentiment and noun analysis (for all users; no training use)</td>
-          <td>Agreed at service use</td>
-        </tr>
-        <tr>
-          <td>Google (Gemini API)<br><small>※ via Firebase Cloud Functions</small></td>
-          <td>Gratitude diary text, user display name</td>
-          <td>Premium AI insights and recommendations (no training use). Diary text is transmitted through Firebase Cloud Functions (our server code) to Gemini API; it is not stored and is discarded immediately after response generation.</td>
-          <td><strong>Separate consent (revocable)</strong></td>
-        </tr>
-        <tr>
-          <td>Google (Firebase Analytics)</td>
-          <td>App usage events, device info, advertising ID</td>
-          <td>App quality improvement and analytics</td>
-          <td>Agreed at service use</td>
-        </tr>
-        <tr>
           <td>Google (AdMob)</td>
-          <td>Device identifier, IP address</td>
-          <td>Non-personalized ad delivery</td>
-          <td>Agreed at service use</td>
+          <td>Device identifiers, IP address, ad interaction and diagnostic data</td>
+          <td>Serving and measuring non-personalized ads</td>
         </tr>
         <tr>
-          <td>Google Play Store / Apple App Store</td>
-          <td>Payment information</td>
-          <td>In-app purchase processing</td>
-          <td>Agreed at purchase</td>
+          <td>Google (Firebase Authentication / Firestore)</td>
+          <td>Account information from earlier versions; journal entries and stats saved in the cloud</td>
+          <td>Importing from an old account (available until June 2027)</td>
+        </tr>
+        <tr>
+          <td>Apple (Sign in with Apple)</td>
+          <td>Apple sign-in credentials</td>
+          <td>Identity verification when importing from an old account (iOS)</td>
         </tr>
       </tbody>
     </table>
 
-    <h2>5. Data Retention and Deletion</h2>
+    <p>Starting with version 1.3.0, the App no longer uses AI analysis (Google Gemini API), server-side sentiment analysis (Google Cloud Natural Language API), usage analytics (Firebase Analytics), or in-app purchases. Mood and keyword analysis runs on your device.</p>
+
+    <h2>5. Retention and Deletion</h2>
     <ul>
-      <li>Upon your request to delete your account, we will promptly delete your personal data.</li>
-      <li>Diary entries, usage records, and profile information will be permanently deleted within <strong>30 days</strong> of account deletion.</li>
-      <li>Payment records will be retained for <strong>5 years</strong> as required by applicable law.</li>
-      <li>Local data stored on your device (notification settings, etc.) is automatically removed when the App is uninstalled.</li>
+      <li><strong>Data on your device:</strong> Deleted immediately when you uninstall the App or use [Settings &gt; Reset &gt; Delete all data]. It may be included in your operating system's device backups (iCloud Backup, Android Auto Backup), according to your backup settings.</li>
+      <li><strong>Cloud data from earlier versions:</strong> Account information, journal entries, and stats saved in the cloud by earlier versions (1.2.x and below) are kept only to support importing, and will be <strong>permanently deleted after June 2027</strong>. To have them deleted sooner, contact us below or use the <a href="./delete-account.html">data deletion request page</a>.</li>
+      <li><strong>Past subscription payment records:</strong> Retained for <strong>5 years</strong> as required by applicable consumer protection laws.</li>
     </ul>
 
-    <h2>6. AI Feature Consent (Premium Only)</h2>
+    <h2>6. Advertising and Tracking</h2>
     <div class="highlight">
-      <p>Premium subscribers who wish to use <strong>AI Insights and Gratitude Recommendations</strong> must provide separate consent for their diary text to be sent to Google LLC (Gemini API).</p>
+      <p>The App requests <strong>non-personalized ads only</strong>. It does not show ads based on your interests or your activity in other apps or websites, does not track you, and does not request App Tracking Transparency (ATT) permission on iOS.</p>
     </div>
     <ul>
-      <li><strong>When consent is obtained:</strong> At premium subscription checkout, or at first use of AI features</li>
-      <li><strong>Data transferred:</strong> Gratitude diary text, user display name (for personalization)</li>
-      <li><strong>Purpose:</strong> Generation of monthly AI insights and daily gratitude recommendations</li>
-      <li><strong>Processing:</strong> The Gemini API does not use transmitted data for model training (Google's official policy).</li>
-      <li><strong>Retention:</strong> Data is transmitted transiently during the API call. Generated responses are stored in the user's Firestore document (<code>users/{uid}/recommendations</code>, <code>users/{uid}/insights</code>) and are deleted when the account is deleted.</li>
-      <li><strong>Revocation:</strong> You may revoke consent at any time via <strong>[Settings &gt; Revoke AI Feature Consent]</strong> inside the App.</li>
+      <li>Ads are limited to content rated PG or lower.</li>
+      <li>On Android, you can reset or delete your advertising ID in [Settings &gt; Google &gt; Ads].</li>
+      <li>No other analytics or tracking SDKs (Firebase Analytics, Amplitude, Mixpanel, etc.) are used.</li>
     </ul>
-    <p>AI feature consent applies <strong>only to premium AI insights and recommendations via the Gemini API</strong>. Even if you decline or revoke consent, the following features remain available:</p>
+
+    <h2>7. Your Rights</h2>
     <ul>
-      <li>Writing, saving, and viewing gratitude diary entries</li>
-      <li>Automated sentiment and noun analysis with charts (via Google Cloud Natural Language)</li>
-      <li>Premium subscription and ad-removal benefits</li>
-      <li>Streaks, XP, levels, and statistics features</li>
+      <li><strong>Data on your device:</strong> Export a backup file or delete everything at any time from [Settings &gt; My Data] in the App.</li>
+      <li><strong>Cloud data from earlier versions:</strong> You may request access, correction, deletion, or restriction by contacting us below, and we will respond without undue delay.</li>
     </ul>
 
-    <h2>7. Advertising and Tracking</h2>
-    <div class="highlight">
-      <p>This App displays <strong>non-personalized ads only</strong>. We do not track your interests or behavior for targeted advertising purposes.</p>
-    </div>
+    <h2>8. Security</h2>
     <ul>
-      <li>Users who have purchased a premium subscription or the ad-removal product will not see any ads.</li>
-      <li>We do not use third-party analytics or tracking SDKs (e.g., Amplitude, Mixpanel).</li>
-      <li>Google Firebase Analytics is used solely for app quality improvement analytics and is not used for personalized advertising tracking.</li>
+      <li>Journal entries and activity records stay on your device and are not sent to the Operator's servers.</li>
+      <li>Importing from an old account and ad traffic use SSL/TLS encryption.</li>
+      <li>Importing is read-only, and you are signed out as soon as it finishes.</li>
     </ul>
 
-    <h2>8. Your Rights</h2>
-    <p>You have the following rights regarding your personal data.</p>
-    <ul>
-      <li><strong>Right of access:</strong> You may request a summary of the personal data we hold about you.</li>
-      <li><strong>Right to rectification or erasure:</strong> You may request correction or deletion of inaccurate information.</li>
-      <li><strong>Right to restriction:</strong> You may request that we stop processing your personal data.</li>
-      <li><strong>AI feature consent revocation:</strong> You may revoke AI feature consent instantly at Settings &gt; Revoke AI Feature Consent.</li>
-      <li><strong>Account deletion:</strong> You can delete your account at any time from the App's settings.</li>
-    </ul>
-    <p>To exercise any of these rights, please contact us at the address below and we will respond promptly.</p>
+    <h2>9. Children's Privacy</h2>
+    <p>The App is not directed to children under 13 (or 16 where applicable under local law) and does not knowingly collect personal information from them.</p>
 
-    <h2>9. Data Security</h2>
-    <ul>
-      <li>Passwords are stored in encrypted form and are not accessible to the Operator.</li>
-      <li>All data transmission uses SSL/TLS encryption.</li>
-      <li>Firebase security rules ensure that only authorized users can access their own data.</li>
-      <li>Diary data is securely stored on Google Cloud (Firebase Firestore).</li>
-    </ul>
-
-    <h2>10. Children's Privacy</h2>
-    <p>This App does not knowingly collect personal information from children under the age of 13 (or 16 where applicable under local law). If we become aware that a child under this age has provided us with personal data, we will delete it immediately. Premium subscription and AI features are available only to users aged 14 and older.</p>
-
-    <h2>11. Changes to This Policy</h2>
+    <h2>10. Changes to This Policy</h2>
     <p>If this Privacy Policy changes, we will notify you at least 7 days before the changes take effect via an in-app notice or email. The updated policy will be posted on this page.</p>
 
-    <h2>12. Contact Us</h2>
+    <h2>11. Contact Us</h2>
     <div class="highlight">
       <p><strong>App Name:</strong> Gratitude Diary</p>
       <p><strong>Developer:</strong> Gratitude Diary Dev Team (Logblock)</p>
       <p><strong>Email:</strong> <a href="mailto:logblockai@gmail.com">logblockai@gmail.com</a></p>
-      <p><strong>GitHub:</strong> <a href="https://github.com/Logblock/gratitudediary.app">https://github.com/Logblock/gratitudediary.app</a></p>
     </div>
     <p>For any privacy-related inquiries or to exercise your rights (access, correction, deletion, or restriction), please contact us at the email above and we will respond without undue delay.</p>
 
